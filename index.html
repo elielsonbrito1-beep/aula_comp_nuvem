@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EletroLar - loja de eletrodomésticos moderna">
+  <title>EletroLar | Eletrodomésticos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a href="#" class="logo"><span>⚡</span> EletroLar</a>
+      <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+      <nav id="menu">
+        <a href="#inicio">Início</a>
+        <a href="#categorias">Categorias</a>
+        <a href="#ofertas">Ofertas</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <button class="cart-btn" id="cartBtn" aria-label="Abrir carrinho">🛒 <b id="cartCount">0</b></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-content">
+        <div>
+          <span class="tag">OFERTAS ESPECIAIS</span>
+          <h1>Seu lar mais moderno, <span>prático e inteligente.</span></h1>
+          <p>Encontre geladeiras, TVs, máquinas de lavar, micro-ondas e muito mais com preços especiais.</p>
+          <a href="#ofertas" class="btn">Ver ofertas</a>
+        </div>
+        <div class="hero-card">
+          <div class="hero-icon">📺</div>
+          <span>SMART TV 55"</span>
+          <strong>R$ 2.499,90</strong>
+          <small>ou 10x sem juros</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="categorias">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">EXPLORE</span><h2>Encontre por categoria</h2></div>
+        </div>
+        <div class="categories">
+          <button class="category" data-category="Todos"><span>🏠</span><b>Todos</b></button>
+          <button class="category" data-category="Cozinha"><span>🍳</span><b>Cozinha</b></button>
+          <button class="category" data-category="Refrigeração"><span>❄️</span><b>Refrigeração</b></button>
+          <button class="category" data-category="Lavanderia"><span>🧺</span><b>Lavanderia</b></button>
+          <button class="category" data-category="TV e Áudio"><span>📺</span><b>TV e Áudio</b></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section products-section" id="ofertas">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">SELEÇÃO ELETROLAR</span><h2>Ofertas em destaque</h2></div>
+          <div class="search"><input id="search" type="search" placeholder="Buscar produto..."> 🔎</div>
+        </div>
+        <div class="products" id="products"></div>
+      </div>
+    </section>
+
+    <section class="banner">
+      <div class="container banner-content">
+        <div><span class="tag">FRETE GRÁTIS</span><h2>Compras acima de R$ 999</h2><p>Aproveite para renovar sua casa pagando menos.</p></div>
+        <a href="#produtos" class="btn btn-light">Comprar agora</a>
+      </div>
+    </section>
+
+    <section class="section" id="produtos">
+      <div class="container benefits">
+        <div><span>🚚</span><h3>Entrega rápida</h3><p>Receba seus produtos com segurança.</p></div>
+        <div><span>🔒</span><h3>Compra segura</h3><p>Seus dados protegidos em todo o processo.</p></div>
+        <div><span>💳</span><h3>Pagamento facilitado</h3><p>Parcele suas compras sem complicação.</p></div>
+        <div><span>🛠️</span><h3>Garantia</h3><p>Suporte para você comprar tranquilo.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="cart" id="cart">
+    <div class="cart-head"><h2>Seu carrinho</h2><button id="closeCart">×</button></div>
+    <div id="cartItems" class="cart-items"><p>Seu carrinho está vazio.</p></div>
+    <div class="cart-footer"><div><span>Total</span><strong id="cartTotal">R$ 0,00</strong></div><button class="btn" id="checkout">Finalizar compra</button></div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <footer id="contato">
+    <div class="container footer-grid">
+      <div><a href="#" class="logo"><span>⚡</span> EletroLar</a><p>Qualidade e tecnologia para transformar sua casa.</p></div>
+      <div><h4>Atendimento</h4><p>Seg–Sáb: 8h às 18h</p><p>(00) 00000-0000</p></div>
+      <div><h4>Institucional</h4><a href="#">Sobre nós</a><a href="#">Política de privacidade</a></div>
+      <div><h4>Redes sociais</h4><p>Instagram · Facebook · WhatsApp</p></div>
+    </div>
+    <div class="copyright">© 2026 EletroLar. Todos os direitos reservados.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
